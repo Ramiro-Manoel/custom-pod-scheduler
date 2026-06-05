@@ -6,7 +6,7 @@ O sistema implementa o paradigma **Produtor-Consumidor** com **Multithreading** 
 
 ## Vídeo de Apresentação
 
-//TODO
+[![Assistir no YouTube](https://img.youtube.com/vi/pWWHKvst1Oc/0.jpg)](https://www.youtube.com/watch?v=pWWHKvst1Oc)
 
 ---
 
